@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+torch
+torchvision
+transformers
+sentence-transformers
+scikit-learn
+scikit-image
+scipy
+Pillow
+requests
+matplotlib
+tensorflow
